@@ -14,7 +14,7 @@ Meu jeito de trabalhar mudou com a IA: eu monto o sistema, defino arquitetura e 
 - Automações e integrações via APIs, com dry-run, backup e rollback — dado errado em produção não é opção
 - Agentes de IA aplicados ao trabalho real: orquestração de modelos, filas de tarefas e revisão humana
 
-## Projetos em destaque
+## Projetos em destaque (em evolução)
 
 - **Financeiro** — painel de receitas e despesas com Next.js, Supabase e autenticação, publicado na Vercel
 - **Agente financeiro com IA** — arquitetura multi-tenant com Supabase, OpenAI e app mobile em Expo
@@ -24,4 +24,4 @@ Meu jeito de trabalhar mudou com a IA: eu monto o sistema, defino arquitetura e 
 
 TypeScript · Next.js · React · Node.js · Supabase · PostgreSQL · MongoDB · n8n · Cloudflare · Vercel · Expo · PHP · APIs REST
 
-📍 Pato Branco, PR, Brasil
+📍 Pato Branco, PR, Brasil · ✉️ danyeljornookio@gmail.com · [LinkedIn](https://www.linkedin.com/in/danyel-jornooki-4218b3249/)
